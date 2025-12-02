@@ -1,0 +1,166 @@
+<html>
+<head>
+  <title>Spice Garden Restaurant</title>
+</head>
+<body>
+
+  <!-- Header -->
+  <h1>Spice Garden</h1>
+  <p>Authentic flavors, warm hospitality.</p>
+
+  <!-- Navigation -->
+  <h2>Navigation</h2>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#reservation">Online Reservation</a></li>
+    <li><a href="#reviews">Customer Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <!-- About -->
+  <h2 id="about">About</h2>
+  <p>Welcome to Spice Garden, a fictional restaurant serving fresh, seasonal dishes inspired by Indian and global cuisine.</p>
+
+  <!-- Menu -->
+  <h2 id="menu">Menu</h2>
+
+  <h3>Starters</h3>
+  <ul>
+    <li>Paneer Tikka — ₹220</li>
+    <li>Veg Spring Rolls — ₹180</li>
+    <li>Chicken Malai Tikka — ₹280</li>
+  </ul>
+
+  <h3>Main Course</h3>
+  <ul>
+    <li>Butter Chicken — ₹350</li>
+    <li>Dal Makhani — ₹240</li>
+    <li>Vegetable Biryani — ₹260</li>
+    <li>Rogan Josh — ₹380</li>
+  </ul>
+
+  <h3>Breads</h3>
+  <ul>
+    <li>Garlic Naan — ₹60</li>
+    <li>Tandoori Roti — ₹25</li>
+  </ul>
+
+  <h3>Desserts</h3>
+  <ul>
+    <li>Gulab Jamun — ₹120</li>
+    <li>Kulfi — ₹140</li>
+  </ul>
+
+  <h3>Beverages</h3>
+  <ul>
+    <li>Masala Chai — ₹50</li>
+    <li>Fresh Lime Soda — ₹80</li>
+  </ul>
+
+  <!-- Online Reservation -->
+  <h2 id="reservation">Online Reservation</h2>
+  <p>Book a table by filling the form below.</p>
+  <form action="/reserve" method="post">
+    <h3>Your Details</h3>
+    <p>
+      <label>Name:</label><br />
+      <input type="text" name="name" required />
+    </p>
+    <p>
+      <label>Email:</label><br />
+      <input type="email" name="email" required />
+    </p>
+    <p>
+      <label>Phone:</label><br />
+      <input type="tel" name="phone" required />
+    </p>
+
+    <h3>Reservation Details</h3>
+    <p>
+      <label>Date:</label><br />
+      <input type="date" name="date" required />
+    </p>
+    <p>
+      <label>Time:</label><br />
+      <input type="time" name="time" required />
+    </p>
+    <p>
+      <label>Guests:</label><br />
+      <select name="guests" required>
+        <option value="">Select</option>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+        <option>5</option>
+        <option>6</option>
+        <option>7</option>
+        <option>8</option>
+      </select>
+    </p>
+    <p>
+      <label>Special requests:</label><br />
+      <textarea name="requests" rows="4" cols="40" placeholder="Allergies, seating preference, occasion"></textarea>
+    </p>
+    <p>
+      <button type="submit">Submit Reservation</button>
+    </p>
+    <p>Note: Replace the form action with your server endpoint.</p>
+  </form>
+
+  <!-- Customer Reviews -->
+  <h2 id="reviews">Customer Reviews</h2>
+
+  <h3>Recent reviews</h3>
+  <ol>
+    <li>
+      <b>Aarav</b> — ★★★★☆
+      <p>Butter chicken was rich and flavorful. Quick service.</p>
+    </li>
+    <li>
+      <b>Neha</b> — ★★★★★
+      <p>Loved the paneer tikka and dal makhani. Cozy ambiance.</p>
+    </li>
+    <li>
+      <b>Rohan</b> — ★★★★☆
+      <p>Great biryani, generous portions. Will come again.</p>
+    </li>
+  </ol>
+
+  <h3>Leave a review</h3>
+  <form action="/review" method="post">
+    <p>
+      <label>Name:</label><br />
+      <input type="text" name="name" required />
+    </p>
+    <p>
+      <label>Rating (1-5):</label><br />
+      <input type="number" name="rating" min="1" max="5" required />
+    </p>
+    <p>
+      <label>Your review:</label><br />
+      <textarea name="review" rows="4" cols="40" required></textarea>
+    </p>
+    <p>
+      <button type="submit">Submit Review</button>
+    </p>
+    <p>Note: Replace the form action with your server endpoint.</p>
+  </form>
+
+  <!-- Contact -->
+  <h2 id="contact">Contact</h2>
+  <p>Address: 123 Flavor Street, XYXY, ZZ</p>
+  <p>Phone: +91-98765-43XXXX</p>
+  <p>Email: hello@spicegarden.example</p>
+
+  <!-- Footer -->
+  <h2>Hours</h2>
+  <ul>
+    <li>Mon–Fri: 12:00 PM – 10:00 PM</li>
+    <li>Sat–Sun: 11:00 AM – 11:00 PM</li>
+  </ul>
+  <p>© 2025 Spice Garden</p>
+
+</body>
+</html>
